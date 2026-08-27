@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: klypz-gpt-worker
+    env: node
+    plan: free
+    branch: main
+    buildCommand: "npm install"
+    startCommand: "npm start"
+    healthCheckPath: "/"
+    instanceCount: 1
+    envVars:
+      - key: DISCORD_TOKEN
+        scope: env
+      - key: DATABASE_URL
+        scope: env

@@ -1,0 +1,31 @@
+{
+  "name": "klypz-gpt",
+  "version": "0.1.0",
+  "description": "KlypzGPT - Discord AI & Security bot",
+  "main": "src/index.js",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon --watch src --exec node src/index.js",
+    "register-commands": "node src/registerCommands.js"
+  },
+  "keywords": [
+    "discord",
+    "bot",
+    "ai",
+    "klypz"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "discord.js": "^14.12.0",
+    "dotenv": "^16.0.0",
+    "pg": "^8.10.0",
+    "axios": "^1.4.0"
+  },
+  "devDependencies": {
+    "nodemon": "^2.0.22"
+  }
+}
